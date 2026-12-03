@@ -48,6 +48,10 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 - Automates personalized, effective proposal creation for freelancers and small businesses  
 - **Pricing:** Freemium
 
+### [GMapsScraper AI](https://gmapsscraper.io) – Google Maps scraper and lead extractor
+- Chrome extension, REST API, and MCP server to extract business names, phones, emails, and ratings from Google Maps
+- **Pricing:** Freemium
+
 ### [Heylibby.ai](https://www.heylibby.ai/) – AI tools for sales and automation  
 - Automate lead qualification and scheduling with intelligent, customizable AI  
 - **Pricing:** Free
