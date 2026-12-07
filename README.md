@@ -68,6 +68,10 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 - Unlock limitless chatbot creation with personalized AI, multilingual support, and cost-effective messaging  
 - **Pricing:** Free
 
+### [Kling AI](https://kling.ai/) – AI video and visual creative automation for B2B outreach and product demos  
+- Generate personalized product demo videos, 4K outbound visuals, and multi-shot launch clips directly from AI agents via open-source [Agent Skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`)  
+- **Pricing:** Freemium
+
 <br><br>
 
 
