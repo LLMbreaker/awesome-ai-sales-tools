@@ -12,6 +12,10 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 - Supercharge productivity with AI-driven business tools  
 - **Pricing:** Freemium
 
+### [Lead Scorer](https://lead-scorer.com/) – B2B marketing and sales from an AI assistant
+- Monitor market conversations, schedule approved LinkedIn posts, qualify prospects, and track sales opportunities through close. Connect via [MCP](https://lead-scorer.com/docs/mcp) or install [Lead Scorer Outreach](https://lead-scorer.com/plugin) for Claude Code and Codex.
+- **Pricing:** Freemium
+
 ### [Gong](https://www.gong.io/) – AI-powered sales enablement tools  
 - Transform sales data into actionable insights, optimize revenue growth  
 - **Pricing:** Contact for Pricing
