@@ -16,6 +16,10 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 - Transform sales data into actionable insights, optimize revenue growth  
 - **Pricing:** Contact for Pricing
 
+### [Graviola](https://graviola.dev/product) – People search and business contact data for AI-assisted prospecting
+- Hosted MCP and REST API for professional people search, available business contact data, and authorized email outreach workflows for recruiting and B2B prospecting.
+- **Pricing:** Free; Pro $40 per workspace/month billed monthly or $348 per workspace/year; Enterprise custom annual contract.
+
 ### [Chorus](https://www.chorus.ai/) – AI-powered sales enablement tools  
 - Transform sales conversations into actionable insights with AI-driven analytics  
 - **Pricing:** Contact for Pricing
