@@ -104,3 +104,5 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 ### [Simple Phones](https://simplephones.ai/) – AI phone dialer and call intelligence  
 - Revolutionize business calls with AI, ensuring no customer is missed  
 - **Pricing:** Free Trial
+
+### [traxy](https://traxy.ai/) - AI GTM engine for B2B teams: find people who match your ideal customer profile and run LinkedIn and email outbound, with every message requiring your approval.
