@@ -71,6 +71,10 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 <br><br>
 
 
+### [FundedThisWeek](https://fundedthisweek.com/) – Daily SEC Form D startup funding signals for B2B sales  
+- Track newly funded U.S. operating startups with pooled fund noise stripped, verified company domains, capital deltas, and open ATS roles via Clay-ready CSV, JSON API, and MCP server  
+- **Pricing:** Freemium (free JSON/CSV previews & email-unlocked weekly CSV; Pro from $49/mo)
+
 ## Social Tools
 
 ### [Leadplay.io](https://leadplay.io?utm_source=github&utm_medium=git-repo&utm_campaign=awesome-ai-sales-tools) – LinkedIn automation for B2B lead generation
