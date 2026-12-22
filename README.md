@@ -104,3 +104,7 @@ Built for sales teams, agencies, and founders to scale outreach safely and book 
 ### [Simple Phones](https://simplephones.ai/) – AI phone dialer and call intelligence  
 - Revolutionize business calls with AI, ensuring no customer is missed  
 - **Pricing:** Free Trial
+
+### [Autotouch AI](https://www.autotouch.ai/) – AI-first sales engagement platform for B2B outbound  
+- Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, and 6-line AI-native parallel & power dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP  
+- **Pricing:** Paid plans from $299/mo (try free with 50 credits, no credit card required)
