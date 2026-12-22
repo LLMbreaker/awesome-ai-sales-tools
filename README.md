@@ -8,6 +8,10 @@
 Built for sales teams, agencies, and founders to scale outreach safely and book more meetings.
 - **Pricing:** Free Trial
 
+### [Uplift Sales](https://upliftsales.com.au) – Outsourced B2B SDR agency for technology companies
+- Dedicated outbound SDR teams running cold calling, cold email, and LinkedIn outreach to book qualified B2B sales meetings.
+- **Pricing:** Contact for Pricing
+
 ### [Worgit.ai](https://worgit.ai/) – AI tools for sales and automation  
 - Supercharge productivity with AI-driven business tools  
 - **Pricing:** Freemium
